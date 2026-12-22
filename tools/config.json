@@ -1,0 +1,33 @@
+{
+ "n": 3831,
+ "name": "Libras Learning Planner",
+ "function": "planner of libras & visual signs adaptations with steps, estimated costs and priorities",
+ "palette": "#a78bfa",
+ "layout": "orbit",
+ "port": 38310,
+ "defaults": [
+  32.0,
+  5.0,
+  200.0,
+  7.0
+ ],
+ "result": [
+  6400.0,
+  6.4,
+  21.88,
+  35.0
+ ],
+ "inputs": [
+  "Adaptation steps planned",
+  "Weeks available",
+  "Estimated cost per step",
+  "Priority steps first"
+ ],
+ "outputs": [
+  "Total estimated cost",
+  "Steps per week",
+  "Priority share (%)",
+  "Days in the plan"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M8 100 L46 34 L68 70 L84 46 L112 100Z\" fill=\"#a78bfa\"/><circle cx=\"92\" cy=\"24\" r=\"11\" fill=\"#a78bfa\" opacity=\".7\"/></svg>"
+}
