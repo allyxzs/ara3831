@@ -1,0 +1,10 @@
+name: ara3831
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Libras Learning Planner — planner of libras & visual signs adaptations with steps, estimated costs and priorities (ARA 3831, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3831:
+    main: src/main.cr
